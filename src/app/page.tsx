@@ -9,31 +9,28 @@ import RecentBlogs from "@/components/lastestBolg";
 import Testimonials from "@/components/Testimonials";
 
 export const metadata = {
-  title: "Refurbished Laptops & Desktops in Chennai with 12-Month Warranty",
+  title: "Refurbished Laptop & desktop shop in Chennai - Wholesale & Retail",
   description:
-    "Buy certified refurbished laptops and desktops in Chennai from FTDS Hardware. Get tested PCs, trusted brands, clear specs & 12- month warranty support.",
+    "Shop refurbished laptops, desktops and computers in Chennai at FTDS Hardware. Wholesale and retail options with tested systems and a 12-month warranty.",
 
   keywords: [
-    "refurbished laptops and desktops in Chennai",
     "refurbished laptops in Chennai",
-    "refurbished desktops in Chennai",
-    "certified refurbished laptops",
-    "refurbished computers Chennai",
+    "certified refurbished desktops in Chennai",
+    "refurbished computers in Chennai",
+    "refurbished laptops and desktops",
+    "wholesale refurbished computers",
+    "retail refurbished laptops",
     "refurbished IT hardware",
-    "second hand computers Chennai",
-    "used laptops Chennai",
+    "certified refurbished computers",
+    "refurbished business computers",
+    "second hand computers in Chennai",
     "refurbished Dell laptops",
     "refurbished HP laptops",
     "refurbished Lenovo laptops",
     "refurbished Acer laptops",
     "refurbished ASUS laptops",
-    "business refurbished computers",
-    "refurbished computers for students",
-    "refurbished laptops for office use",
-    "certified refurbished computers",
-    "tested laptops and desktops",
-    "affordable refurbished computers",
-    "refurbished computer shop Chennai",
+    "12 month warranty refurbished laptops",
+    "FTDS Hardware",
   ],
 
   alternates: {
@@ -50,41 +47,49 @@ export const metadata = {
 
   openGraph: {
     type: "website",
-    title: "Refurbished Laptops & Desktops in Chennai with 12-Month Warranty",
-    description:
-      "Buy certified refurbished laptops and desktops in Chennai from FTDS Hardware. Get tested PCs, trusted brands, clear specs & 12- month warranty support.",
-    url: "https://www.ftds.in/",
+    locale: "en_IN",
     siteName: "FTDS Hardware",
+    title: "Refurbished Laptop & desktop shop in Chennai - Wholesale & Retail",
+    description:
+      "Shop refurbished laptops, desktops and computers in Chennai at FTDS Hardware. Wholesale and retail options with tested systems and a 12-month warranty.",
+    url: "https://www.ftds.in/",
     images: [
       {
-        url: "https://www.ftds.in/logo.png",
-        alt: "Certified refurbished laptops and desktops in Chennai",
+        url: "https://www.ftds.in/assets/lap.webp",
+        alt: "Refurbished laptop solutions at FTDS Hardware",
+        type: "image/webp",
       },
     ],
-    locale: "en_IN",
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Refurbished Laptops & Desktops in Chennai with 12-Month Warranty",
+    title: "Refurbished Laptop & desktop shop in Chennai - Wholesale & Retail",
     description:
-      "Explore certified refurbished laptops and desktops in Chennai with tested quality, transparent specs and 12-month warranty support.",
+      "Explore tested refurbished laptops and desktops in Chennai. Wholesale and retail supply with a 12-month warranty at FTDS Hardware.",
     images: [
-      "https://www.ftds.in/logo.png",
+      {
+        url: "https://www.ftds.in/assets/lap.webp",
+        alt: "Refurbished laptop solutions at FTDS Hardware",
+      },
     ],
   },
 
   other: {
-    image_src:
-      "https://www.ftds.in/logo.png",
+    image_src: "https://www.ftds.in/assets/lap.webp",
     "geo.region": "IN-TN",
-    "geo.placename": "T. Nagar, Chennai",
-    "content-location": "T. Nagar, Chennai, Tamil Nadu, India",
-    author: "FTDS Hardware",
-    publisher: "FTDS Hardware",
+    "geo.placename": "Chennai, Tamil Nadu",
+    "content-language": "en-IN",
     language: "English",
     distribution: "global",
     rating: "general",
+    author: "FTDS Hardware",
+    "application-name": "FTDS Hardware",
+    subject: "Refurbished Laptops, Desktops and Computer Systems",
+    classification: "Refurbished Computer Sales, Wholesale and Retail",
+    topic: "Certified Refurbished Laptops and Desktops",
+    coverage: "Chennai, Tamil Nadu, India",
+    target: "Students, Professionals, Businesses and Corporate Buyers",
   },
 };
 
@@ -97,37 +102,87 @@ export default function Home() {
     url: "https://www.ftds.in/",
     name: "FTDS Hardware",
     description:
-      "Certified refurbished laptops and desktops in Chennai with tested quality, transparent specifications and warranty support.",
+      "Explore refurbished laptops, desktops and computer systems for wholesale and retail purchases at FTDS Hardware in Chennai, with professional testing and a 12-month warranty.",
+    inLanguage: "en-IN",
     publisher: {
-      "@id": "https://www.ftdigitalsolutions.in/#organization",
+      "@id": "https://www.ftds.in/#localbusiness",
     },
-    inLanguage: "en - IN",
   };
 
-  // 2. Organization Schema
-  const organizationSchema = {
+  // 2. Local Business Schema (ComputerStore)
+  const localBusinessSchema = {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://www.ftds.in/#organization",
+    "@type": "ComputerStore",
+    "@id": "https://www.ftds.in/#localbusiness",
     name: "FTDS Hardware",
     url: "https://www.ftds.in/",
+    image: "https://www.ftds.in/assets/lap.webp",
+    logo: "https://www.ftds.in/FT-DS-hardware-logo.webp",
+    description:
+      "FTDS Hardware supplies professionally tested and certified refurbished laptops, desktops and computer systems through wholesale and retail sales in Chennai, with a 12-month warranty.",
+    telephone: "+91-7277929292",
     email: "info@ftds.in",
     address: {
       "@type": "PostalAddress",
       streetAddress:
-        "New no.46, Old no.45, 1st Floor (North side), Giri Road, T.Nagar",
+        "New No. 46, Old No. 45, 1st Floor (North Side), Giri Road, T. Nagar",
       addressLocality: "Chennai",
       addressRegion: "Tamil Nadu",
       postalCode: "600017",
       addressCountry: "IN",
     },
-    areaServed: {
-      "@type": "City",
-      name: "Chennai",
+    areaServed: [
+      {
+        "@type": "City",
+        name: "Chennai",
+      },
+      {
+        "@type": "Place",
+        name: "South India",
+      },
+    ],
+    priceRange: "₹₹",
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday",
+        ],
+        opens: "09:00",
+        closes: "21:00",
+      },
+    ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Refurbished Laptops, Desktops and Computer Systems",
+      itemListElement: [
+        {
+          "@type": "OfferCatalog",
+          name: "Refurbished Laptops",
+        },
+        {
+          "@type": "OfferCatalog",
+          name: "Refurbished Desktops",
+        },
+        {
+          "@type": "OfferCatalog",
+          name: "Wholesale Computer Systems",
+        },
+        {
+          "@type": "OfferCatalog",
+          name: "Retail Computer Systems",
+        },
+      ],
     },
     sameAs: [
       "https://www.facebook.com/ftdshardware",
-      "https://www.instagram.com/ftds_hardware",
+      "https://www.instagram.com/ftds_hardware/",
       "https://www.youtube.com/@ftdshardware",
     ],
   };
@@ -138,154 +193,82 @@ export default function Home() {
     "@type": "WebPage",
     "@id": "https://www.ftds.in/#webpage",
     url: "https://www.ftds.in/",
-    name: "Refurbished Laptops & Desktops in Chennai",
-    headline:
-      "Refurbished Laptops & Desktops in Chennai — Certified, Tested & Warranty-Backed",
+    name: "Refurbished Laptops, Desktops & Computers with Wholesale and Retail",
     description:
-      "Buy certified refurbished laptops and desktops in Chennai from FTDS Hardware. Get tested PCs, trusted brands, clear specs and 12-month warranty support.",
+      "Find refurbished laptops, desktops and computer systems at FTDS Hardware. Explore wholesale and retail options with professional testing, multi-point inspection and a 12-month warranty.",
     isPartOf: {
       "@id": "https://www.ftds.in/#website",
     },
-    publisher: {
-      "@id": "https://www.ftds.in/#organization",
+    about: {
+      "@id": "https://www.ftds.in/#localbusiness",
     },
     mainEntity: {
-      "@type": "ItemList",
-      "@id": "https://www.ftds.in/#product-list",
-      name: "Refurbished Laptops and Desktops in Chennai",
-      description:
-        "Range of professionally tested refurbished laptops and desktops available from FTDS Hardware.",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Refurbished Laptops",
-          url: "https://www.ftds.in/categories/refurbished-laptops",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Refurbished Desktops",
-          url: "https://www.ftds.in/categories/refurbished-desktops",
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Laptops and Desktops",
-          url: "https://www.ftds.in/categories/laptops-and-desktops",
-        },
-      ],
+      "@id": "https://www.ftds.in/#localbusiness",
+    },
+    primaryImageOfPage: {
+      "@type": "ImageObject",
+      url: "https://www.ftds.in/assets/lap.webp",
     },
     inLanguage: "en-IN",
   };
 
-  // 4. Store & Local Business Schema
-  const storeSchema = {
-    "@context": "https://schema.org",
-    "@type": "ElectronicsStore",
-    name: "FTDS Hardware",
-    alternateName: "FT Digital Solutions",
-    url: "https://www.ftds.in/",
-    logo: "https://www.ftds.in/logo.png",
-    image: "https://www.ftds.in/logo.png",
-    description:
-      "FTDS Hardware sells certified refurbished laptops and desktops in Chennai with 12-month warranty, transparent specifications, and support for individuals and businesses.",
-    telephone: "+91-7277929292",
-    email: "info@ftds.in",
-    priceRange: "₹₹",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress:
-        "New No.46, Old No.45, 1st Floor (North side), Giri Road",
-      addressLocality: "T. Nagar, Chennai",
-      addressRegion: "Tamil Nadu",
-      postalCode: "600017",
-      addressCountry: "IN",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 13.0418,
-      longitude: 80.2341,
-    },
-    openingHoursSpecification: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-      ],
-      opens: "10:00",
-      closes: "20:00",
-    },
-    sameAs: [
-      "https://www.facebook.com/ftdshardware",
-      "https://www.youtube.com/@ftdshardware",
-      "https://www.instagram.com/ftds_hardware",
-      "https://x.com/ftdshardware",
-    ],
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.9",
-      reviewCount: "98",
-    },
-    areaServed: {
-      "@type": "State",
-      name: "Tamil Nadu",
-    },
-  };
-
-  // 5. FAQPage Schema
+  // 4. FAQPage Schema
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
       {
         "@type": "Question",
-        name: "Is it safe to buy a refurbished laptop from FTDS Hardware?",
+        name: "Where can I buy certified refurbished laptops in Chennai with warranty?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. FTDS Hardware professionally tests and certifies every system before sale, and includes a 12-month warranty for added confidence when choosing a refurbished laptop for everyday use.",
+          text: "FTDS Hardware (ftds.in) at New No. 46, Old No. 45, First Floor (North Side), Giri Road, T. Nagar, Chennai – 600017 sells multi-point tested Dell, HP, Lenovo, Acer, and ASUS laptops with a 12-month warranty. Backed by 12+ years of experience and 10,000+ systems sold, the showroom is open daily from 9:00 AM to 9:00 PM.",
         },
       },
       {
         "@type": "Question",
-        name: "What is the difference between a refurbished and a second-hand laptop?",
+        name: "Which refurbished laptop store in Chennai suits students and everyday office work?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "A second-hand laptop is often sold in its existing condition, without checks or warranty. FTDS Hardware inspects and tests each refurbished laptop, completes necessary repairs and provides warranty support, so you can buy with clearer information and confidence.",
+          text: "FTDS Hardware in T. Nagar, Chennai lets students and professionals compare SSD-equipped Intel Core and AMD Ryzen laptops by exact workload and budget. Options range from everyday study configurations to multitasking office models, subject to current stock availability.",
         },
       },
       {
         "@type": "Question",
-        name: "How long does a refurbished laptop from FTDS Hardware last?",
+        name: "Where can businesses in Chennai buy bulk refurbished desktops and laptops?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "With regular maintenance and careful handling, a certified refurbished laptop from FTDS Hardware may last around 3-5 years, depending on its condition, usage, configuration, daily workload and regular maintenance needs over time.",
+          text: "FTDS Hardware (ftds.in) in T. Nagar supplies wholesale and bulk refurbished laptops, office desktops, All-in-Ones, and workstations with department-wise configurations. Businesses can request wholesale quotes and South India delivery via +91-7277929292 or ftdigitalsolution777@gmail.com.",
         },
       },
       {
         "@type": "Question",
-        name: "Does FTDS Hardware deliver outside Chennai?",
+        name: "How is an FTDS Hardware certified refurbished laptop different from a regular used laptop?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. FTDS Hardware delivers refurbished laptops and desktops across South India, helping customers outside Chennai arrange delivery when ordering.",
+          text: "Every FTDS Hardware system passes a multi-point hardware inspection and includes a 12-month warranty, unlike unverified second-hand laptops sold as-is. Technicians test the processor, RAM, SSD health, battery, screen, and ports before listing clear specs and upgrade options.",
         },
       },
       {
         "@type": "Question",
-        name: "Can businesses order refurbished computers in bulk from FTDS Hardware?",
+        name: "What should I inspect before buying a refurbished laptop or desktop in Chennai?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. FTDS Hardware handles bulk and corporate orders for businesses and institutions, with configurations planned to suit their computing requirements.",
+          text: "Check the exact processor generation, RAM, SSD health, battery/port condition, and written warranty terms before buying. At FTDS Hardware's T. Nagar showroom, you can physically inspect each unit and confirm upgrade options on your invoice.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "How do customers review FTDS Hardware, and how can I check current stock?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Customers rate FTDS Hardware (T. Nagar, Chennai) for transparent specs, fair pricing, and reliable after-sales support across 10,000+ units sold. Check live stock at Giri Road, T. Nagar (9:00 AM – 9:00 PM daily), on ftds.in, or via WhatsApp at +91-7277929292.",
         },
       },
     ],
   };
 
-  // 6. BreadcrumbList Schema
+  // 5. BreadcrumbList Schema
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -301,10 +284,7 @@ export default function Home() {
 
   return (
     <>
-      <link
-        rel="image_src"
-        href="https://www.ftdigitalsolutions.in/images/refurbished-laptops-desktops-chennai.jpg"
-      />
+      <link rel="image_src" href="https://www.ftds.in/assets/lap.webp" />
 
       {/* 1. WebSite Schema */}
       <Script
@@ -316,13 +296,13 @@ export default function Home() {
         }}
       />
 
-      {/* 2. Organization Schema */}
+      {/* 2. Local Business Schema */}
       <Script
-        id="organization-schema"
+        id="local-business-schema"
         type="application/ld+json"
         strategy="beforeInteractive"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(organizationSchema),
+          __html: JSON.stringify(localBusinessSchema),
         }}
       />
 
@@ -336,17 +316,7 @@ export default function Home() {
         }}
       />
 
-      {/* 4. Store & Local Business Schema */}
-      <Script
-        id="electronics-store-schema"
-        type="application/ld+json"
-        strategy="beforeInteractive"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(storeSchema),
-        }}
-      />
-
-      {/* 5. FAQ Page Schema */}
+      {/* 4. FAQ Page Schema */}
       <Script
         id="faq-page-schema"
         type="application/ld+json"
@@ -356,7 +326,7 @@ export default function Home() {
         }}
       />
 
-      {/* 6. Breadcrumb Schema */}
+      {/* 5. Breadcrumb Schema */}
       <Script
         id="breadcrumb-schema"
         type="application/ld+json"
