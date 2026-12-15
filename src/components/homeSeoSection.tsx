@@ -1,5 +1,4 @@
 "use client";
-{/* ===================== READ MORE SECTION ===================== */ }
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -27,6 +26,8 @@ import {
     BatteryCharging,
     Store,
     Users,
+    MemoryStick,
+    ArrowUpRight,
 } from "lucide-react";
 
 export default function HomeSeoSection() {
@@ -598,102 +599,95 @@ export default function HomeSeoSection() {
                                 </div>
                             </div>
 
-                                    {/* 4 Buyer Segments */}
-                                    <div className="mt-8 space-y-4">
-                                        {[
-                                            {
-                                                title: "Individual buyers",
-                                                desc: "Laptops and desktops for study, home use and professional tasks.",
-                                                num: "01",
-                                                badgeColor: "bg-blue-500",
-                                            },
-                                            {
-                                                title: "Small businesses",
-                                                desc: "Systems for accounts, administration, sales and daily operations.",
-                                                num: "02",
-                                                badgeColor: "bg-purple-500",
-                                            },
-                                            {
-                                                title: "Corporate and institutional buyers",
-                                                desc: "Bulk quantities and configurations planned around user roles.",
-                                                num: "03",
-                                                badgeColor: "bg-emerald-500",
-                                            },
-                                            {
-                                                title: "Trade buyers",
-                                                desc: "Wholesale enquiries based on available models and stock.",
-                                                num: "04",
-                                                badgeColor: "bg-orange-500",
-                                            },
-                                        ].map((item) => (
-                                            <div
-                                                key={item.num}
-                                                className="flex gap-4 md:gap-5 items-start bg-gray-50/80 hover:bg-gray-50 p-4 sm:p-5 rounded-2xl border border-gray-200/80 transition-all duration-200"
-                                            >
-                                                <div
-                                                    className={`flex-shrink-0 w-10 h-10 rounded-xl ${item.badgeColor} text-white flex items-center justify-center font-bold text-sm shadow-sm`}
-                                                >
-                                                    {item.num}
-                                                </div>
-                                                <div>
-                                                    <h4 className="text-base sm:text-lg font-bold text-gray-900">
-                                                        {item.title}
-                                                    </h4>
-                                                    <p className="text-gray-600 mt-1 text-sm sm:text-base leading-relaxed">
-                                                        {item.desc}
-                                                    </p>
-                                                </div>
-                                            </div>
+                            {/* 4 Buyer Segments */}
+                            <div className="mt-8 space-y-4">
+                                {[
+                                    {
+                                        title: "Individual buyers",
+                                        desc: "Laptops and desktops for study, home use and professional tasks.",
+                                        num: "01",
+                                        badgeColor: "bg-blue-500",
+                                    },
+                                    {
+                                        title: "Small businesses",
+                                        desc: "Systems for accounts, administration, sales and daily operations.",
+                                        num: "02",
+                                        badgeColor: "bg-purple-500",
+                                    },
+                                    {
+                                        title: "Corporate and institutional buyers",
+                                        desc: "Bulk quantities and configurations planned around user roles.",
+                                        num: "03",
+                                        badgeColor: "bg-emerald-500",
+                                    },
+                                    {
+                                        title: "Trade buyers",
+                                        desc: "Wholesale enquiries based on available models and stock.",
+                                        num: "04",
+                                        badgeColor: "bg-orange-500",
+                                    },
+                                ].map((item) => (
+                                    <div
+                                        key={item.num}
+                                        className="flex gap-4 md:gap-5 items-start bg-gray-50/80 hover:bg-gray-50 p-4 sm:p-5 rounded-2xl border border-gray-200/80 transition-all duration-200"
+                                    >
+                                        <div
+                                            className={`flex-shrink-0 w-10 h-10 rounded-xl ${item.badgeColor} text-white flex items-center justify-center font-bold text-sm shadow-sm`}
+                                        >
+                                            {item.num}
+                                        </div>
+                                        <div>
+                                            <h4 className="text-base sm:text-lg font-bold text-gray-900">
+                                                {item.title}
+                                            </h4>
+                                            <p className="text-gray-600 mt-1 text-sm sm:text-base leading-relaxed">
+                                                {item.desc}
+                                            </p>
                                         </div>
                                     </div>
+                                ))}
+                            </div>
 
-                                    {/* Outro Paragraph */}
-                                    <div className="mt-6 p-5 bg-gradient-to-r from-orange-50/70 via-amber-50/40 to-white rounded-2xl border border-orange-200/80 text-gray-700 text-sm sm:text-base leading-relaxed shadow-2xs">
-                                        Buyers interested in refurbished laptops in Chennai can share their preferred brands, quantities and budgets. Businesses can also compare refurbished desktops in Chennai based on their operational requirements.
-                                    </div>
+                            {/* Outro Paragraph */}
+                            <div className="mt-6 p-5 bg-gradient-to-r from-orange-50/70 via-amber-50/40 to-white rounded-2xl border border-orange-200/80 text-gray-700 text-sm sm:text-base leading-relaxed shadow-2xs">
+                                Buyers interested in refurbished laptops in Chennai can share their preferred brands, quantities and budgets. Businesses can also compare refurbished desktops in Chennai based on their operational requirements.
+                            </div>
+
+                            {/* RIGHT CONTENT (Sticky on large screens) */}
+                            <div className="relative mt-10 lg:mt-0 lg:sticky lg:top-24">
+                                <Image
+                                    src="/assets/lap.webp"
+                                    alt="Laptop"
+                                    width={500}
+                                    height={300}
+                                    className="w-full h-auto rounded-2xl shadow-sm border border-gray-200/80"
+                                />
+
+                                <div className="relative bg-white border border-gray-200/90 rounded-3xl p-6 md:p-8 text-gray-800 shadow-sm mt-6">
+                                    <h4 className="text-xl md:text-2xl font-bold mb-3 text-gray-900">
+                                        Trusted for Refurbished IT Solutions
+                                    </h4>
+                                    <p className="text-gray-600 mb-6 text-sm md:text-base leading-relaxed">
+                                        FTDS Hardware serves students, professionals and enterprises with refurbished IT solutions across Chennai for everyday work, business tasks and varied computing needs.
+                                    </p>
+                                    <p>
+                                        With over 12 years of experience and more than 10,000 systems sold, FTDS Hardware provides buyers with an established business background when exploring refurbished computer solutions. Always review the specifications and condition of the selected unit before purchasing.
+                                    </p>
                                 </div>
                             </div>
 
-                                {/* RIGHT CONTENT (Sticky on large screens) */}
-                                <div className="relative mt-10 lg:mt-0 lg:sticky lg:top-24">
-                                    <Image
-                                        src="/assets/lap.webp"
-                                        alt="Laptop"
-                                        width={500}
-                                        height={300}
-                                        className="w-full h-auto rounded-2xl shadow-sm border border-gray-200/80"
-                                    />
-
-                                    <div className="relative bg-white border border-gray-200/90 rounded-3xl p-6 md:p-8 text-gray-800 shadow-sm mt-6">
-                                        <h4 className="text-xl md:text-2xl font-bold mb-3 text-gray-900">
-                                            Trusted for Refurbished IT Solutions
-                                        </h4>
-                                        <p className="text-gray-600 mb-6 text-sm md:text-base leading-relaxed">
-                                            FTDS Hardware serves students, professionals and enterprises with refurbished IT solutions across Chennai for everyday work, business tasks and varied computing needs.
-                                        </p>
-                                        <p>
-                                            With over 12 years of experience and more than 10,000 systems sold, FTDS Hardware provides buyers with an established business background when exploring refurbished computer solutions. Always review the specifications and condition of the selected unit before purchasing.
-                                        </p>
-                                    </div>
+                            <div className="grid grid-cols-3 gap-4 text-center py-4 border-y border-gray-100">
+                                <div>
+                                    <p className="text-xl md:text-3xl font-extrabold text-orange-600">10K+</p>
+                                    <p className="text-xs md:text-sm text-gray-600 mt-0.5">Systems Sold</p>
                                 </div>
-
-                                        <div className="grid grid-cols-3 gap-4 text-center py-4 border-y border-gray-100">
-                                            <div>
-                                                <p className="text-xl md:text-3xl font-extrabold text-orange-600">10K+</p>
-                                                <p className="text-xs md:text-sm text-gray-600 mt-0.5">Systems Sold</p>
-                                            </div>
-                                            <div>
-                                                <p className="text-xl md:text-3xl font-extrabold text-gray-900">12+</p>
-                                                <p className="text-xs md:text-sm text-gray-600 mt-0.5">Years Experience</p>
-                                            </div>
-                                            <div>
-                                                <p className="text-xl md:text-3xl font-extrabold text-emerald-600">98%</p>
-                                                <p className="text-xs md:text-sm text-gray-600 mt-0.5">Satisfaction</p>
-                                            </div>
-                                        </div>
-
-
-                                    </div>
+                                <div>
+                                    <p className="text-xl md:text-3xl font-extrabold text-gray-900">12+</p>
+                                    <p className="text-xs md:text-sm text-gray-600 mt-0.5">Years Experience</p>
+                                </div>
+                                <div>
+                                    <p className="text-xl md:text-3xl font-extrabold text-emerald-600">98%</p>
+                                    <p className="text-xs md:text-sm text-gray-600 mt-0.5">Satisfaction</p>
                                 </div>
                             </div>
 
@@ -809,7 +803,7 @@ export default function HomeSeoSection() {
                                         </div>
                                     </div>
                                 </div>
-                            </div>
+                            </div >
 
                             {/* ROW 7: What to check when visiting a Refurbished laptops shop in Chennai (WHITE THEME) */}
                             <div className="mt-16 relative overflow-hidden bg-gradient-to-br from-white via-orange-50/20 to-amber-50/30 rounded-3xl p-6 sm:p-8 md:p-12 border border-orange-100/80 shadow-sm">
@@ -924,7 +918,7 @@ export default function HomeSeoSection() {
 
                                     </div>
                                 </div>
-                            </div>
+                            </div >
 
                             {/* ROW 8: Plan team purchases with bulk refurbished computers in Chennai (WHITE THEME) */}
                             <div className="mt-16 relative overflow-hidden bg-gradient-to-br from-white via-indigo-50/20 to-purple-50/30 rounded-3xl p-6 sm:p-8 md:p-12 border border-indigo-100/80 shadow-sm">
@@ -1029,7 +1023,7 @@ export default function HomeSeoSection() {
 
                                     </div>
                                 </div>
-                            </div>
+                            </div >
 
                             {/* ROW 9: Practical Value Desktops & Smart Laptop Selection (WHITE THEME) */}
                             <div className="mt-16 relative overflow-hidden bg-gradient-to-br from-white via-teal-50/20 to-emerald-50/30 rounded-3xl p-6 sm:p-8 md:p-12 border border-teal-100/80 shadow-sm">
@@ -1151,9 +1145,9 @@ export default function HomeSeoSection() {
                                         </div> */}
                                     {/* </div> */}
                                 </div>
-                            </div>
-                        </section>
-                    </div>
+                            </div >
+                        </section >
+                    </div >
 
                     {/* READ MORE / LESS BUTTON */}
                     <div className="mt-4 text-center">
@@ -1164,7 +1158,7 @@ export default function HomeSeoSection() {
                             <span>{open ? "Read Less" : "Read More"}</span>
                             {open ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
                         </button>
-                    </div>
+                    </div >
                 </div >
             </div >
         </>
