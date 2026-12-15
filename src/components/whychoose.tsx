@@ -38,15 +38,7 @@ export default function WhyChoose() {
             </div>
 
             <div className="lg:col-span-5">
-              {/* <div className="relative rounded-2xl overflow-hidden shadow-lg border border-white/80 bg-white group">
-                  <Image
-                    src="/assets/lap.webp"
-                    alt="Refurbished Laptops & Desktops in Chennai with 12-Month Warranty"
-                    width={600}
-                    height={420}
-                    className="w-full h-64 sm:h-72 lg:h-80 object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                </div> */}
+
             </div>
             {/* </div> */}
           </div>
