@@ -524,6 +524,79 @@ export default function HomeSeoSection() {
                                     <p className="mt-4 md:mt-5 text-gray-600 text-base md:text-lg leading-relaxed">
                                         FTDS Hardware serves individual buyers, businesses and resellers through retail sales and wholesale supply, subject to stock availability.
                                     </p>
+                                </div>
+                            </div>
+
+                            {/* Section 9: H3 Inspection Checklist with Image */}
+                            <div className="bg-white border border-gray-200/90 rounded-3xl p-6 md:p-10 shadow-sm">
+                                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                                    <div className="lg:col-span-8">
+                                        <h3 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3 leading-snug">
+                                            What to inspect before choosing Bulk Refurbished Computers Chennai
+                                        </h3>
+                                        <p className="text-gray-700 text-base md:text-lg leading-relaxed mb-6">
+                                            Review these points before looking at price:
+                                        </p>
+
+                                        <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+                                            <li className="flex items-start gap-3 bg-slate-50 border border-gray-200/70 rounded-2xl p-4">
+                                                <Cpu className="w-5 h-5 text-orange-600 flex-shrink-0 mt-1" />
+                                                <span className="text-gray-700 text-sm md:text-base leading-relaxed">
+                                                    <span className="font-semibold text-gray-900">Processor:</span> Verify the exact model and generation, not only the Intel Core or AMD Ryzen family.
+                                                </span>
+                                            </li>
+                                            <li className="flex items-start gap-3 bg-slate-50 border border-gray-200/70 rounded-2xl p-4">
+                                                <MemoryStick className="w-5 h-5 text-blue-600 flex-shrink-0 mt-1" />
+                                                <span className="text-gray-700 text-sm md:text-base leading-relaxed">
+                                                    <span className="font-semibold text-gray-900">Memory:</span> Select RAM capacity that suits your software and multitasking needs.
+                                                </span>
+                                            </li>
+                                            <li className="flex items-start gap-3 bg-slate-50 border border-gray-200/70 rounded-2xl p-4">
+                                                <HardDrive className="w-5 h-5 text-purple-600 flex-shrink-0 mt-1" />
+                                                <span className="text-gray-700 text-sm md:text-base leading-relaxed">
+                                                    <span className="font-semibold text-gray-900">Storage:</span> Check SSD or hard-drive type, capacity and working condition.
+                                                </span>
+                                            </li>
+                                            <li className="flex items-start gap-3 bg-slate-50 border border-gray-200/70 rounded-2xl p-4">
+                                                <Laptop className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-1" />
+                                                <span className="text-gray-700 text-sm md:text-base leading-relaxed">
+                                                    <span className="font-semibold text-gray-900">Laptop condition:</span> Examine the display, keyboard, touchpad, hinges, ports and battery.
+                                                </span>
+                                            </li>
+                                            <li className="flex items-start gap-3 bg-slate-50 border border-gray-200/70 rounded-2xl p-4">
+                                                <Monitor className="w-5 h-5 text-indigo-600 flex-shrink-0 mt-1" />
+                                                <span className="text-gray-700 text-sm md:text-base leading-relaxed">
+                                                    <span className="font-semibold text-gray-900">Desktop compatibility:</span> Check monitor outputs, USB ports, network connections and expansion options.
+                                                </span>
+                                            </li>
+                                            <li className="flex items-start gap-3 bg-slate-50 border border-gray-200/70 rounded-2xl p-4">
+                                                <ArrowUpRight className="w-5 h-5 text-amber-600 flex-shrink-0 mt-1" />
+                                                <span className="text-gray-700 text-sm md:text-base leading-relaxed">
+                                                    <span className="font-semibold text-gray-900">Upgrade potential:</span> Confirm which memory or storage upgrades the specific model supports.
+                                                </span>
+                                            </li>
+                                        </ul>
+
+                                        <div className="bg-orange-50/70 border border-orange-100 rounded-2xl p-4 md:p-5">
+                                            <p className="text-gray-700 text-base md:text-lg leading-relaxed">
+                                                When comparing Used computers in Chennai, ask FTDS Hardware about inspection findings, repairs and each unit&apos;s condition before ordering.
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div className="lg:col-span-4">
+                                        <div className="relative rounded-2xl overflow-hidden shadow-md border border-gray-100 group">
+                                            <Image
+                                                src="/assets/about/3.webp"
+                                                alt="Refurbished laptops and desktops inspection in Chennai"
+                                                width={500}
+                                                height={560}
+                                                className="w-full h-72 sm:h-80 lg:h-[440px] object-cover group-hover:scale-105 transition-transform duration-500"
+                                            />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
                                     {/* 4 Buyer Segments */}
                                     <div className="mt-8 space-y-4">
@@ -571,7 +644,7 @@ export default function HomeSeoSection() {
                                                     </p>
                                                 </div>
                                             </div>
-                                        ))}
+                                        </div>
                                     </div>
 
                                     {/* Outro Paragraph */}
@@ -579,6 +652,7 @@ export default function HomeSeoSection() {
                                         Buyers interested in refurbished laptops in Chennai can share their preferred brands, quantities and budgets. Businesses can also compare refurbished desktops in Chennai based on their operational requirements.
                                     </div>
                                 </div>
+                            </div>
 
                                 {/* RIGHT CONTENT (Sticky on large screens) */}
                                 <div className="relative mt-10 lg:mt-0 lg:sticky lg:top-24">
@@ -597,6 +671,11 @@ export default function HomeSeoSection() {
                                         <p className="text-gray-600 mb-6 text-sm md:text-base leading-relaxed">
                                             FTDS Hardware serves students, professionals and enterprises with refurbished IT solutions across Chennai for everyday work, business tasks and varied computing needs.
                                         </p>
+                                        <p>
+                                            With over 12 years of experience and more than 10,000 systems sold, FTDS Hardware provides buyers with an established business background when exploring refurbished computer solutions. Always review the specifications and condition of the selected unit before purchasing.
+                                        </p>
+                                    </div>
+                                </div>
 
                                         <div className="grid grid-cols-3 gap-4 text-center py-4 border-y border-gray-100">
                                             <div>
@@ -1058,6 +1137,19 @@ export default function HomeSeoSection() {
                                         </div>
 
                                     </div>
+
+                                    {/* <div className="lg:col-span-4">
+                                            <div className="rounded-xl overflow-hidden shadow-sm border border-orange-100">
+                                                <Image
+                                                    src="/assets/banner-2.webp"
+                                                    alt="FTDS Hardware Store T. Nagar Chennai"
+                                                    width={500}
+                                                    height={300}
+                                                    className="w-full h-44 object-cover"
+                                                />
+                                            </div>
+                                        </div> */}
+                                    {/* </div> */}
                                 </div>
                             </div>
                         </section>
@@ -1073,8 +1165,8 @@ export default function HomeSeoSection() {
                             {open ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
                         </button>
                     </div>
-                </div>
-            </div>
+                </div >
+            </div >
         </>
     );
 }

@@ -95,6 +95,23 @@ export default function WhyChoose() {
                 ))}
               </div>
             </div>
+          </div>
+        </div>
+
+        {/* Section 5 & 6: Visual Showcase + Workspace Cards */}
+        <div className="max-w-7xl mx-auto mt-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white border border-gray-200/90 rounded-3xl p-6 md:p-10 shadow-sm">
+            <div className="lg:col-span-5">
+              <div className="relative rounded-2xl overflow-hidden shadow-md border border-gray-100 group">
+                <Image
+                  src="/assets/about/1.webp"
+                  alt="Refurbished laptops and desktops showroom in Chennai"
+                  width={600}
+                  height={450}
+                  className="w-full h-64 sm:h-80 lg:h-[360px] object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+            </div>
 
             {/* 4 Feature Cards */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
