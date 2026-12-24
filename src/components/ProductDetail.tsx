@@ -9,7 +9,7 @@ import { useVendor } from '@/context/VendorContext';
 import { InvalidateQueryFilters, useQueryClient } from '@tanstack/react-query';
 import { deleteCartitemsApi, postCartitemApi, updateCartitemsApi } from '@/api-endpoints/CartsApi';
 import LoginModal from './LoginModel';
-import { ShoppingCart } from 'lucide-react';
+import { ShoppingCart, ChevronLeft, ChevronRight } from 'lucide-react';
 import { slugConvert } from '../../lib/utils';
 import Image from 'next/image';
 import { addToGuestCart, updateGuestCartQty, removeFromGuestCart } from '@/lib/cartUtils';
@@ -40,6 +40,33 @@ export default function ProductDetail({ productId, productDetails: currentProduc
   const [getUserName, setUserName] = useState<string | null>(null);
   const queryClient = useQueryClient();
   const [signInmodal, setSignInModal] = useState(false);
+  const [selectedImageIndex, setSelectedImageIndex] = useState(0);
+
+  const productImages: string[] = (() => {
+    const urls = Array.isArray(currentProduct?.image_urls)
+      ? currentProduct.image_urls.filter((url: unknown): url is string => typeof url === 'string' && url.trim().length > 0)
+      : [];
+    if (urls.length > 0) return urls;
+    if (typeof currentProduct?.image === 'string' && currentProduct.image.trim().length > 0) {
+      return [currentProduct.image];
+    }
+    return ['/assets/lap.webp'];
+  })();
+
+  useEffect(() => {
+    setSelectedImageIndex(0);
+  }, [currentProduct?.id]);
+
+  const activeImage = productImages[selectedImageIndex] || productImages[0];
+  const productAlt = currentProduct?.title || currentProduct?.name || 'Product Image';
+
+  const handlePrevImage = () => {
+    setSelectedImageIndex((prev) => (prev === 0 ? productImages.length - 1 : prev - 1));
+  };
+
+  const handleNextImage = () => {
+    setSelectedImageIndex((prev) => (prev === productImages.length - 1 ? 0 : prev + 1));
+  };
 
   useEffect(() => {
     const storedUserId = localStorage.getItem('userId');
@@ -129,15 +156,67 @@ export default function ProductDetail({ productId, productDetails: currentProduc
       <div className="max-w-6xl mx-auto px-4 py-8">
         <div className="grid md:grid-cols-2 gap-6">
           {/* Product Images */}
-          <div className=" h-fit rounded">
-            <Image
-              src={currentProduct?.image_urls?.[0]}
-              alt={currentProduct?.title || currentProduct?.name || 'Product Image'}
-              width={600}
-              height={600}
-              priority
-              className="w-full h-96 object-contain border p-4"
-            />
+          <div className="h-fit rounded">
+            <div className="relative bg-white border rounded-xl overflow-hidden">
+              <Image
+                src={activeImage}
+                alt={`${productAlt} - ${selectedImageIndex + 1}`}
+                width={600}
+                height={600}
+                priority
+                className="w-full h-96 object-contain p-4"
+              />
+
+              {productImages.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    onClick={handlePrevImage}
+                    aria-label="Previous image"
+                    className="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/90 hover:bg-white border border-gray-200 shadow flex items-center justify-center text-gray-700 hover:text-orange-600 transition"
+                  >
+                    <ChevronLeft className="w-5 h-5" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleNextImage}
+                    aria-label="Next image"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/90 hover:bg-white border border-gray-200 shadow flex items-center justify-center text-gray-700 hover:text-orange-600 transition"
+                  >
+                    <ChevronRight className="w-5 h-5" />
+                  </button>
+                </>
+              )}
+            </div>
+
+            {productImages.length > 1 && (
+              <div className="mt-4 flex flex-wrap gap-3">
+                {productImages.map((imgUrl, idx) => {
+                  const isActive = idx === selectedImageIndex;
+                  return (
+                    <button
+                      key={`${imgUrl}-${idx}`}
+                      type="button"
+                      onClick={() => setSelectedImageIndex(idx)}
+                      aria-label={`View image ${idx + 1}`}
+                      className={`relative w-20 h-20 rounded-lg border bg-white overflow-hidden p-1 transition-all ${
+                        isActive
+                          ? 'border-orange-500 ring-2 ring-orange-200'
+                          : 'border-gray-200 hover:border-gray-400 opacity-80 hover:opacity-100'
+                      }`}
+                    >
+                      <Image
+                        src={imgUrl}
+                        alt={`${productAlt} thumbnail ${idx + 1}`}
+                        width={80}
+                        height={80}
+                        className="w-full h-full object-contain"
+                      />
+                    </button>
+                  );
+                })}
+              </div>
+            )}
           </div>
 
           {/* Product Info */}
