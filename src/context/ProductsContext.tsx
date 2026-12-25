@@ -17,7 +17,7 @@ export function ProductsProvider({ children }: any) {
   // const vendorId = 66;
   const { data, isLoading }: any = useQuery({
     queryKey: ['getProductData', vendorId],
-    queryFn: () => getProductApi(`?vendor_id=${vendorId}`),
+    queryFn: () => getProductApi(`?vendor_id=${vendorId}&status=true`),
     enabled: !!vendorId
   });
 
