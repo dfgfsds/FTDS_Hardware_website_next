@@ -1,4 +1,4 @@
-export const baseUrl = 'https://test-ecomapi.ftdigitalsolutions.org'; // LIVE API
+export const baseUrl = 'https://ecomapi.ftdigitalsolutions.org'; // LIVE API
 // export const baseUrl = 'https://test-ecomapi.ftdigitalsolutions.org'; // Test API
 
 
